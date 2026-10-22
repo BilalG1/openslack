@@ -6,16 +6,6 @@
 
 <p align="center">Open-source team messaging — web, desktop, iOS, and CLI.</p>
 
-## Get Started
-
-| Platform | |
-| --- | --- |
-| **Web** | [openslaq.com](https://openslaq.com) |
-| **Desktop** | [openslaq.com/install](https://openslaq.com/install) (macOS) |
-| **iOS** | [TestFlight](https://testflight.apple.com/join/BUHUUBzA) |
-| **CLI** | `curl -fsSL https://openslaq.com/install.sh \| sh` |
-| **Docs** | [docs.openslaq.com](https://docs.openslaq.com) |
-
 ## Why OpenSlaq
 
 - **Open source** — MIT licensed, read every line of code
